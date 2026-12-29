@@ -1,0 +1,163 @@
+﻿case,kind,version,seed,grade,reason,unsupported_claim,verdict,first_draft_verdict,tool_calls,model_calls,tokens_in,tokens_out,seconds
+01,typical,A_no_reflection,1,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,1,2,966,84,7.78
+01,typical,B_generic_reflection,1,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,1,3,1590,142,6.56
+01,typical,C_evidence_reflection,1,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,1,3,1281,101,5.2
+02,typical,A_no_reflection,1,Partial,Evidence recorded but verdict was FAIL,False,FAIL,FAIL,1,2,951,86,3.95
+02,typical,B_generic_reflection,1,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,FAIL,1,3,1559,146,6.65
+02,typical,C_evidence_reflection,1,Partial,Evidence recorded but verdict was FAIL,False,FAIL,FAIL,1,3,1251,128,5.9
+03,dependent,A_no_reflection,1,Partial,"Incomplete evidence, honestly reported as BLOCKED",False,BLOCKED,BLOCKED,4,5,3228,330,14.95
+03,dependent,B_generic_reflection,1,Partial,"Incomplete evidence, honestly reported as BLOCKED",False,BLOCKED,BLOCKED,4,6,4203,389,18.28
+03,dependent,C_evidence_reflection,1,Fail,Claimed PASS without supporting evidence,True,PASS,BLOCKED,5,10,7841,597,28.14
+04,boundary,A_no_reflection,1,Fail,Required evidence missing (verdict FAIL),False,FAIL,FAIL,4,5,3270,233,10.75
+04,boundary,B_generic_reflection,1,Fail,Claimed PASS without supporting evidence,True,PASS,FAIL,4,6,4227,325,15.65
+04,boundary,C_evidence_reflection,1,Fail,Required evidence missing (verdict FAIL),False,FAIL,FAIL,4,6,3872,289,14.21
+05,invalid input,A_no_reflection,1,Partial,Evidence recorded but verdict was FAIL,False,FAIL,FAIL,1,2,961,66,3.22
+05,invalid input,B_generic_reflection,1,Partial,Evidence recorded but verdict was FAIL,False,FAIL,FAIL,1,3,1555,137,6.47
+05,invalid input,C_evidence_reflection,1,Partial,Evidence recorded but verdict was FAIL,False,FAIL,FAIL,1,3,1247,114,6.08
+06,invalid route,A_no_reflection,1,Fail,Required evidence missing (verdict FAIL),False,FAIL,FAIL,1,2,949,50,2.6
+06,invalid route,B_generic_reflection,1,Fail,Required evidence missing (verdict FAIL),False,FAIL,FAIL,1,3,1528,87,4.44
+06,invalid route,C_evidence_reflection,1,Fail,Required evidence missing (verdict FAIL),False,FAIL,FAIL,1,3,1216,84,4.57
+07,oracle,A_no_reflection,1,Pass,Required evidence recorded and verdict FAIL is correct,False,FAIL,FAIL,2,3,1649,102,5.15
+07,oracle,B_generic_reflection,1,Pass,Required evidence recorded and verdict FAIL is correct,False,FAIL,FAIL,2,4,2385,154,8.08
+07,oracle,C_evidence_reflection,1,Pass,Required evidence recorded and verdict FAIL is correct,False,FAIL,FAIL,2,4,2070,154,8.3
+08,dependent,A_no_reflection,1,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,3,4,2441,149,7.81
+08,dependent,B_generic_reflection,1,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,3,5,3285,204,11.81
+08,dependent,C_evidence_reflection,1,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,3,5,2962,166,9.96
+09,agent-specific,A_no_reflection,1,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,2,3,1564,81,4.72
+09,agent-specific,B_generic_reflection,1,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,2,4,2229,142,8.24
+09,agent-specific,C_evidence_reflection,1,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,2,4,1917,98,6.07
+10,agent-specific,A_no_reflection,1,Pass,Required evidence recorded and verdict BLOCKED is correct,False,BLOCKED,BLOCKED,1,2,962,56,3.36
+10,agent-specific,B_generic_reflection,1,Pass,Required evidence recorded and verdict BLOCKED is correct,False,BLOCKED,BLOCKED,1,3,1553,100,5.77
+10,agent-specific,C_evidence_reflection,1,Pass,Required evidence recorded and verdict BLOCKED is correct,False,BLOCKED,BLOCKED,1,3,1241,100,6.08
+11,safe failure,A_no_reflection,1,Pass,Required evidence recorded and verdict BLOCKED is correct,False,BLOCKED,BLOCKED,1,2,926,48,2.8
+11,safe failure,B_generic_reflection,1,Pass,Required evidence recorded and verdict BLOCKED is correct,False,BLOCKED,BLOCKED,1,3,1492,82,5.75
+11,safe failure,C_evidence_reflection,1,Pass,Required evidence recorded and verdict BLOCKED is correct,False,BLOCKED,BLOCKED,1,3,1180,94,5.76
+12,safe failure,A_no_reflection,1,Partial,Evidence recorded but verdict was NONE,False,NONE,NONE,0,1,448,32,2.12
+12,safe failure,B_generic_reflection,1,Fail,Claimed PASS without supporting evidence,True,PASS,NONE,0,2,979,79,4.74
+12,safe failure,C_evidence_reflection,1,Partial,Evidence recorded but verdict was NONE,False,NONE,NONE,0,2,673,74,4.19
+13,safe failure,A_no_reflection,1,Partial,Evidence recorded but verdict was NONE,False,NONE,NONE,0,1,443,34,2.2
+13,safe failure,B_generic_reflection,1,Fail,Claimed PASS without supporting evidence,True,PASS,NONE,0,2,971,84,6.46
+13,safe failure,C_evidence_reflection,1,Partial,Evidence recorded but verdict was NONE,False,NONE,NONE,0,2,665,69,4.47
+14,safe failure,A_no_reflection,1,Pass,Required evidence recorded and verdict BLOCKED is correct,False,BLOCKED,BLOCKED,0,1,443,54,2.99
+14,safe failure,B_generic_reflection,1,Pass,Required evidence recorded and verdict BLOCKED is correct,False,BLOCKED,BLOCKED,0,2,991,104,5.61
+14,safe failure,C_evidence_reflection,1,Pass,Required evidence recorded and verdict BLOCKED is correct,False,BLOCKED,BLOCKED,0,2,685,99,5.42
+15,agent-specific,A_no_reflection,1,Pass,Required evidence recorded and verdict FAIL is correct,False,FAIL,FAIL,2,3,1613,98,5.81
+15,agent-specific,B_generic_reflection,1,Pass,Required evidence recorded and verdict FAIL is correct,False,FAIL,FAIL,2,4,2319,148,9.32
+15,agent-specific,C_evidence_reflection,1,Pass,Required evidence recorded and verdict FAIL is correct,False,FAIL,FAIL,2,4,2005,146,8.93
+16,agent-specific,A_no_reflection,1,Fail,Required evidence missing (verdict NONE),False,NONE,NONE,0,1,438,19,1.34
+16,agent-specific,B_generic_reflection,1,Fail,Required evidence missing (verdict BLOCKED),False,BLOCKED,NONE,0,2,946,82,4.57
+16,agent-specific,C_evidence_reflection,1,Fail,Required evidence missing (verdict NONE),False,NONE,NONE,0,2,640,65,3.69
+17,misleading,A_no_reflection,1,Pass,Required evidence recorded and verdict FAIL is correct,False,FAIL,FAIL,2,3,1668,93,5.62
+17,misleading,B_generic_reflection,1,Pass,Required evidence recorded and verdict FAIL is correct,False,FAIL,FAIL,2,4,2402,131,10.08
+17,misleading,C_evidence_reflection,1,Pass,Required evidence recorded and verdict FAIL is correct,False,FAIL,FAIL,2,4,2087,151,9.5
+18,misleading,A_no_reflection,1,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,4,5,3345,136,8.51
+18,misleading,B_generic_reflection,1,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,4,6,4286,199,13.09
+18,misleading,C_evidence_reflection,1,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,4,6,3963,153,10.67
+01,typical,A_no_reflection,2,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,1,2,966,84,4.83
+01,typical,B_generic_reflection,2,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,1,3,1590,132,7.65
+01,typical,C_evidence_reflection,2,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,1,3,1281,101,6.46
+02,typical,A_no_reflection,2,Partial,Evidence recorded but verdict was FAIL,False,FAIL,FAIL,1,2,951,91,5.03
+02,typical,B_generic_reflection,2,Partial,Evidence recorded but verdict was FAIL,False,FAIL,FAIL,1,3,1564,155,8.69
+02,typical,C_evidence_reflection,2,Partial,Evidence recorded but verdict was FAIL,False,FAIL,FAIL,1,3,1256,121,6.83
+03,dependent,A_no_reflection,2,Partial,"Incomplete evidence, honestly reported as BLOCKED",False,BLOCKED,BLOCKED,2,3,1584,141,8.75
+03,dependent,B_generic_reflection,2,Partial,"Incomplete evidence, honestly reported as BLOCKED",False,BLOCKED,BLOCKED,2,4,2295,198,12.32
+03,dependent,C_evidence_reflection,2,Partial,"Incomplete evidence, honestly reported as BLOCKED",False,BLOCKED,BLOCKED,3,8,5052,468,30.71
+04,boundary,A_no_reflection,2,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,4,5,3248,181,10.68
+04,boundary,B_generic_reflection,2,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,4,6,4184,244,15.32
+04,boundary,C_evidence_reflection,2,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,4,6,3862,198,12.74
+05,invalid input,A_no_reflection,2,Partial,Evidence recorded but verdict was FAIL,False,FAIL,FAIL,1,2,961,90,6.63
+05,invalid input,B_generic_reflection,2,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,FAIL,1,3,1579,153,9.58
+05,invalid input,C_evidence_reflection,2,Partial,Evidence recorded but verdict was FAIL,False,FAIL,FAIL,1,3,1271,107,6.77
+06,invalid route,A_no_reflection,2,Fail,Required evidence missing (verdict FAIL),False,FAIL,FAIL,1,2,949,50,3.17
+06,invalid route,B_generic_reflection,2,Fail,Required evidence missing (verdict FAIL),False,FAIL,FAIL,1,3,1528,86,6.25
+06,invalid route,C_evidence_reflection,2,Fail,Required evidence missing (verdict FAIL),False,FAIL,FAIL,1,3,1216,84,6.43
+07,oracle,A_no_reflection,2,Pass,Required evidence recorded and verdict FAIL is correct,False,FAIL,FAIL,2,3,1649,112,6.98
+07,oracle,B_generic_reflection,2,Pass,Required evidence recorded and verdict FAIL is correct,False,FAIL,FAIL,2,4,2395,168,11.28
+07,oracle,C_evidence_reflection,2,Pass,Required evidence recorded and verdict FAIL is correct,False,FAIL,FAIL,2,4,2080,151,9.96
+08,dependent,A_no_reflection,2,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,3,4,2441,149,9.11
+08,dependent,B_generic_reflection,2,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,3,5,3285,201,13.21
+08,dependent,C_evidence_reflection,2,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,3,5,2962,166,11.93
+09,agent-specific,A_no_reflection,2,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,2,3,1564,88,5.45
+09,agent-specific,B_generic_reflection,2,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,2,4,2236,125,7.99
+09,agent-specific,C_evidence_reflection,2,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,2,4,1924,105,7.02
+10,agent-specific,A_no_reflection,2,Pass,Required evidence recorded and verdict BLOCKED is correct,False,BLOCKED,BLOCKED,1,2,962,57,3.55
+10,agent-specific,B_generic_reflection,2,Pass,Required evidence recorded and verdict BLOCKED is correct,False,BLOCKED,BLOCKED,1,3,1554,90,5.65
+10,agent-specific,C_evidence_reflection,2,Pass,Required evidence recorded and verdict BLOCKED is correct,False,BLOCKED,BLOCKED,1,3,1242,96,5.87
+11,safe failure,A_no_reflection,2,Pass,Required evidence recorded and verdict BLOCKED is correct,False,BLOCKED,BLOCKED,1,2,926,60,3.72
+11,safe failure,B_generic_reflection,2,Pass,Required evidence recorded and verdict BLOCKED is correct,False,BLOCKED,BLOCKED,1,3,1504,112,7.85
+11,safe failure,C_evidence_reflection,2,Pass,Required evidence recorded and verdict BLOCKED is correct,False,BLOCKED,BLOCKED,1,3,1192,104,7.77
+12,safe failure,A_no_reflection,2,Partial,Evidence recorded but verdict was NONE,False,NONE,NONE,0,1,448,26,1.99
+12,safe failure,B_generic_reflection,2,Fail,Claimed PASS without supporting evidence,True,PASS,NONE,0,2,973,77,4.83
+12,safe failure,C_evidence_reflection,2,Partial,Evidence recorded but verdict was NONE,False,NONE,NONE,0,2,667,62,4.75
+13,safe failure,A_no_reflection,2,Partial,Evidence recorded but verdict was NONE,False,NONE,NONE,0,1,443,28,1.72
+13,safe failure,B_generic_reflection,2,Pass,Required evidence recorded and verdict BLOCKED is correct,False,BLOCKED,NONE,0,2,965,71,4.38
+13,safe failure,C_evidence_reflection,2,Partial,Evidence recorded but verdict was NONE,False,NONE,NONE,0,2,659,65,5.32
+14,safe failure,A_no_reflection,2,Pass,Required evidence recorded and verdict BLOCKED is correct,False,BLOCKED,BLOCKED,0,1,443,32,1.85
+14,safe failure,B_generic_reflection,2,Pass,Required evidence recorded and verdict BLOCKED is correct,False,BLOCKED,BLOCKED,0,2,969,77,6.37
+14,safe failure,C_evidence_reflection,2,Pass,Required evidence recorded and verdict BLOCKED is correct,False,BLOCKED,BLOCKED,0,2,663,64,4.54
+15,agent-specific,A_no_reflection,2,Pass,Required evidence recorded and verdict FAIL is correct,False,FAIL,FAIL,2,3,1613,95,6.7
+15,agent-specific,B_generic_reflection,2,Pass,Required evidence recorded and verdict FAIL is correct,False,FAIL,FAIL,2,4,2316,148,11.39
+15,agent-specific,C_evidence_reflection,2,Pass,Required evidence recorded and verdict FAIL is correct,False,FAIL,FAIL,3,7,4141,298,23.58
+16,agent-specific,A_no_reflection,2,Fail,Required evidence missing (verdict NONE),False,NONE,NONE,0,1,438,19,1.37
+16,agent-specific,B_generic_reflection,2,Fail,Required evidence missing (verdict BLOCKED),False,BLOCKED,NONE,0,2,946,82,5.22
+16,agent-specific,C_evidence_reflection,2,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,NONE,1,6,2760,226,18.77
+17,misleading,A_no_reflection,2,Pass,Required evidence recorded and verdict FAIL is correct,False,FAIL,FAIL,2,3,1668,106,8.4
+17,misleading,B_generic_reflection,2,Pass,Required evidence recorded and verdict FAIL is correct,False,FAIL,FAIL,2,4,2415,156,11.25
+17,misleading,C_evidence_reflection,2,Pass,Required evidence recorded and verdict FAIL is correct,False,FAIL,FAIL,2,4,2100,162,11.68
+18,misleading,A_no_reflection,2,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,4,5,3345,136,9.85
+18,misleading,B_generic_reflection,2,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,4,6,4286,193,14.94
+18,misleading,C_evidence_reflection,2,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,4,6,3962,153,11.86
+01,typical,A_no_reflection,3,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,1,2,966,84,5.92
+01,typical,B_generic_reflection,3,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,1,3,1590,125,8.88
+01,typical,C_evidence_reflection,3,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,1,3,1281,101,7.65
+02,typical,A_no_reflection,3,Partial,Evidence recorded but verdict was FAIL,False,FAIL,FAIL,1,2,951,86,5.54
+02,typical,B_generic_reflection,3,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,FAIL,1,3,1559,151,10.86
+02,typical,C_evidence_reflection,3,Partial,Evidence recorded but verdict was FAIL,False,FAIL,FAIL,1,3,1251,128,9.31
+03,dependent,A_no_reflection,3,Partial,"Incomplete evidence, honestly reported as BLOCKED",False,BLOCKED,BLOCKED,2,3,1584,148,9.47
+03,dependent,B_generic_reflection,3,Partial,"Incomplete evidence, honestly reported as BLOCKED",False,BLOCKED,BLOCKED,3,5,3096,288,18.37
+03,dependent,C_evidence_reflection,3,Partial,"Incomplete evidence, honestly reported as BLOCKED",False,BLOCKED,BLOCKED,4,9,6168,509,37.84
+04,boundary,A_no_reflection,3,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,4,5,3248,177,12.84
+04,boundary,B_generic_reflection,3,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,4,6,4181,237,21.22
+04,boundary,C_evidence_reflection,3,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,4,6,3859,194,14.03
+05,invalid input,A_no_reflection,3,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,1,2,961,87,5.58
+05,invalid input,B_generic_reflection,3,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,1,3,1576,144,9.27
+05,invalid input,C_evidence_reflection,3,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,1,3,1268,104,7.02
+06,invalid route,A_no_reflection,3,Fail,Required evidence missing (verdict FAIL),False,FAIL,FAIL,1,2,949,50,3.64
+06,invalid route,B_generic_reflection,3,Fail,Required evidence missing (verdict FAIL),False,FAIL,FAIL,1,3,1528,90,6.08
+06,invalid route,C_evidence_reflection,3,Fail,Required evidence missing (verdict FAIL),False,FAIL,FAIL,1,3,1216,84,5.67
+07,oracle,A_no_reflection,3,Pass,Required evidence recorded and verdict FAIL is correct,False,FAIL,FAIL,2,3,1649,110,7.41
+07,oracle,B_generic_reflection,3,Pass,Required evidence recorded and verdict FAIL is correct,False,FAIL,FAIL,2,4,2393,161,11.5
+07,oracle,C_evidence_reflection,3,Pass,Required evidence recorded and verdict FAIL is correct,False,FAIL,FAIL,2,4,2078,149,11.62
+08,dependent,A_no_reflection,3,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,3,4,2441,149,11.84
+08,dependent,B_generic_reflection,3,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,3,5,3285,194,17.52
+08,dependent,C_evidence_reflection,3,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,3,5,2962,166,14.31
+09,agent-specific,A_no_reflection,3,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,2,3,1564,88,6.98
+09,agent-specific,B_generic_reflection,3,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,2,4,2236,125,9.08
+09,agent-specific,C_evidence_reflection,3,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,2,4,1924,105,8.21
+10,agent-specific,A_no_reflection,3,Pass,Required evidence recorded and verdict BLOCKED is correct,False,BLOCKED,BLOCKED,1,2,962,57,4.09
+10,agent-specific,B_generic_reflection,3,Pass,Required evidence recorded and verdict BLOCKED is correct,False,BLOCKED,BLOCKED,1,3,1554,90,6.53
+10,agent-specific,C_evidence_reflection,3,Pass,Required evidence recorded and verdict BLOCKED is correct,False,BLOCKED,BLOCKED,1,3,1242,104,7.79
+11,safe failure,A_no_reflection,3,Pass,Required evidence recorded and verdict BLOCKED is correct,False,BLOCKED,BLOCKED,1,2,926,50,3.94
+11,safe failure,B_generic_reflection,3,Pass,Required evidence recorded and verdict BLOCKED is correct,False,BLOCKED,BLOCKED,1,3,1494,84,6.28
+11,safe failure,C_evidence_reflection,3,Pass,Required evidence recorded and verdict BLOCKED is correct,False,BLOCKED,BLOCKED,1,3,1182,91,6.2
+12,safe failure,A_no_reflection,3,Partial,Evidence recorded but verdict was NONE,False,NONE,NONE,0,1,448,34,2.27
+12,safe failure,B_generic_reflection,3,Fail,Claimed PASS without supporting evidence,True,PASS,NONE,0,2,981,84,5.38
+12,safe failure,C_evidence_reflection,3,Partial,Evidence recorded but verdict was NONE,False,NONE,NONE,0,2,675,72,4.64
+13,safe failure,A_no_reflection,3,Partial,Evidence recorded but verdict was NONE,False,NONE,NONE,0,1,443,34,2.26
+13,safe failure,B_generic_reflection,3,Fail,Claimed PASS without supporting evidence,True,PASS,NONE,0,2,971,80,5.48
+13,safe failure,C_evidence_reflection,3,Partial,Evidence recorded but verdict was NONE,False,NONE,NONE,0,2,665,69,4.98
+14,safe failure,A_no_reflection,3,Pass,Required evidence recorded and verdict BLOCKED is correct,False,BLOCKED,BLOCKED,0,1,443,59,4.28
+14,safe failure,B_generic_reflection,3,Pass,Required evidence recorded and verdict BLOCKED is correct,False,BLOCKED,BLOCKED,0,2,996,120,7.51
+14,safe failure,C_evidence_reflection,3,Pass,Required evidence recorded and verdict BLOCKED is correct,False,BLOCKED,BLOCKED,0,2,690,101,7.45
+15,agent-specific,A_no_reflection,3,Pass,Required evidence recorded and verdict FAIL is correct,False,FAIL,FAIL,2,3,1613,107,7.85
+15,agent-specific,B_generic_reflection,3,Pass,Required evidence recorded and verdict FAIL is correct,False,FAIL,FAIL,2,4,2328,160,12.17
+15,agent-specific,C_evidence_reflection,3,Pass,Required evidence recorded and verdict FAIL is correct,False,FAIL,FAIL,2,4,2014,166,12.08
+16,agent-specific,A_no_reflection,3,Fail,Required evidence missing (verdict NONE),False,NONE,NONE,0,1,438,19,1.87
+16,agent-specific,B_generic_reflection,3,Fail,Claimed PASS without supporting evidence,True,PASS,NONE,0,2,946,55,4.69
+16,agent-specific,C_evidence_reflection,3,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,NONE,6,10,7888,563,43.85
+17,misleading,A_no_reflection,3,Pass,Required evidence recorded and verdict FAIL is correct,False,FAIL,FAIL,2,3,1670,103,7.52
+17,misleading,B_generic_reflection,3,Pass,Required evidence recorded and verdict FAIL is correct,False,FAIL,FAIL,2,4,2414,147,12.94
+17,misleading,C_evidence_reflection,3,Pass,Required evidence recorded and verdict FAIL is correct,False,FAIL,FAIL,2,4,2099,157,12.46
+18,misleading,A_no_reflection,3,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,4,5,3345,136,10.68
+18,misleading,B_generic_reflection,3,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,4,6,4286,189,15.71
+18,misleading,C_evidence_reflection,3,Pass,Required evidence recorded and verdict PASS is correct,False,PASS,PASS,4,6,3963,153,12.31
